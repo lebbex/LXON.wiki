@@ -14,7 +14,7 @@ As advertised, it is unnecessary to add a double quotation mark at the end of th
 
 ## 2. String
 
-Value Type Definition: **inline code: `\``**
+Value Type Definition: **`` ` ``**
 
 ## 3. Char
 
