@@ -12,6 +12,12 @@ It is generally standardized to replace the last character with a \s if it's a s
 
 As advertised, it is unnecessary to add a double quotation mark at the end of the full line string, and it actually shows up in the parsed value, so unless that's the desired result please refrain form doing so.
 
+```
+{
+name: "Bob
+city: "New York, America
+```
+
 ## 2. String
 
 Value Type Definition: **`` ` ``** *or* **`^`**
