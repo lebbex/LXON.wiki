@@ -18,6 +18,7 @@ Value Type Definition: **`` ` ``** *or* **`^`**
 
 ## 3. Char
 
+
 ## 4. Boolean
 
 ## 5. Number
