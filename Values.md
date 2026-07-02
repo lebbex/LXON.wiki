@@ -72,11 +72,56 @@ false: !
 
 Numbers are self-declared and require no type definition.
 
+To write a number, you just write the number as is, with a negative sign in the case of negative numbers. Decimal numbers are allowed as well.
+
+Positive numbers must never have a plus at the beginning (reason given at the end of this section).
+
+Numbers cannot contain anything other then the number, and they end at the first non-numerical character found, although it is recommended to terminate numbers using spaces or newlines in cases where the LXON might be manually edited later.
+
+```
+{
+pos. num: 500
+neg. num: -50
+dec. num: -3.1416
+```
+
+If a decimal number begins with a zero (it's only decimals), you can skip writing the zero and write the number with a period before. Obviously, only one period is allowed in a number, and the second period terminates the value and returns it.
+
+```
+{
+valid: .592
+extra: -.5
+wrong: .623.59
+# This last value wouldn't parse correctly
+```
+
+Scientific notation is also supported for numbers, and is simply written by appending **`e`** right after the number, as well as a optional sign and the exponent number.
+
+```
+{
+num1: 1.3e5
+num2: -2.6e-3
+num3: .5e+10
+```
+
+### Static Values
+
+There are three static values for numbers:
+* NaN: **`-`**
+* +Infinity: **`+`**
+* -Infinity: **`~`**
+
+```
+not a number: -
+pos infinity: +
+neg infinity: ~
+```
+
 
 
 ## 6. Special Value: **`_`** or **`%`**
 
-Special values are self-declared and require no type definition.
+Special values are self-declared and require no type definition. They're static values.
 
 ```
 {
