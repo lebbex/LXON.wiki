@@ -236,7 +236,9 @@ movement:[ @up_arrow@down_arrow@left_arrow@right_arrow^string`
 
 ## 10. Linear Color: **`=`** or **`/`**
 
-## 11. Binary: **`?`**
+## 11. Enum: **`*`**
+
+## 12. Binary: **`?`**
 
 When you declare a binary field, every subsequent hexadecimal character (0-9 or a-f) or space character is treated as part of the value, spaces being skipped obviously. The first non-hexadecimal character marks the end of the binary field and start of the next field.
 
