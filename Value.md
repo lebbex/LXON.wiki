@@ -16,6 +16,18 @@ As advertised, it is unnecessary to add a double quotation mark at the end of th
 
 Value Type Definition: **`` ` ``** *or* **`^`**
 
+### String Chaining
+
+You can chain strings together (used in arrays) in order to make a list of strings less verbose. Simply, instead of adding a backtick at the start and end of each string, use a caret (**`^`**) to signal the end of a string and start of a new string immediately following the character. 
+
+This reduces arrays from:
+
+```[`hello``world`
+
+to:
+
+``[`hello^world`
+
 ## 3. Char
 
 Value Type Definition: **`'`**
