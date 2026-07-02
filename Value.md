@@ -2,7 +2,7 @@
 
 A value is a piece of stored data, and can be stored under 1 of 10 different types. Do not get values mixed up with [typed keys](https://github.com/lebbex/LXON/wiki/Typed-Keys).
 
-## Full String
+## 1. Full String
 
 Value Type Definition: **`"`**
 
@@ -12,20 +12,20 @@ It is generally standardized to replace the last character with a \s if it's a s
 
 As advertised, it is unnecessary to add a double quotation mark at the end of the full line string, and it actually shows up in the parsed value, so unless that's the desired result please refrain form doing so.
 
-## String
+## 2. String
 
-## Char
+## 3. Char
 
-## Boolean
+## 4. Boolean
 
-## Number
+## 5. Number
 
-## Date
+## 6. Date
 
-## Keybind
+## 7. Keybind
 
-## SRGB Color
+## 8. SRGB Color
 
-## Linear Color
+## 9. Linear Color
 
-## Binary
+## 10. Binary
