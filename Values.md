@@ -85,6 +85,8 @@ neg. num: -50
 dec. num: -3.1416
 ```
 
+### Decimal Numbers
+
 If a decimal number begins with a zero (it's only decimals), you can skip writing the zero and write the number with a period before. Obviously, only one period is allowed in a number, and the second period terminates the value and returns it.
 
 ```
@@ -94,6 +96,8 @@ extra: -.5
 wrong: .623.59
 # This last value wouldn't parse correctly
 ```
+
+### Scientific Notation
 
 Scientific notation is also supported for numbers, and is simply written by appending **`e`** right after the number, as well as a optional sign and the exponent number.
 
