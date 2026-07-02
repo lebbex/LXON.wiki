@@ -246,5 +246,6 @@ Since binary fields end at the first non-hexadecimal character or space, you can
 
 ```
 {
-array:[ ?abab?1020@keybind
+array1:[ ?abab?1020@keybind
+array2:[ ?01^str1`?02^str2`
 ```
