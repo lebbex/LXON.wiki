@@ -1,6 +1,6 @@
 # Definition
 
-A value is a piece of stored data, and can be stored under 1 of 10 different types. Do not get values mixed up with [typed keys](https://github.com/lebbex/LXON/wiki/Typed-Keys).
+A value is a piece of stored data, and can be stored under 1 of 10 different types. Values use a completely different algorithm in most cases then compared to [typed keys](https://github.com/lebbex/LXON/wiki/Typed-Keys). You should usually double check before making assumptions as to how typed keys are typed as opposed to values.
 
 
 
