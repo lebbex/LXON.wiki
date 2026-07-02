@@ -54,18 +54,31 @@ favorite letter: 'N
 
 Booleans are self-declared and require no type definition. They're static values.
 
+To remember which is which is simple. Dollar sign (true) is the most positive character on the keyboard, representing money and prosperity, and the exclamation point (false) is the most negative character on the keyboard, representing arguing, warnings, etc.
+
 ```
 {
-is coolest: $
+true: $
+false: !
 ```
+
+
 
 ## 5. Number
 
 Numbers are self-declared and require no type definition.
 
-## 6. Special Values: **`_`** or **`%`**
 
-Special values are self-declared and require no type definition. There are two special value types.
+
+## 6. Special Value: **`_`** or **`%`**
+
+Special values are self-declared and require no type definition.
+
+```
+{
+null: _
+undefined: %
+```
 
 
 
