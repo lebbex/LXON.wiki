@@ -14,8 +14,8 @@ As advertised, it is unnecessary to add a double quotation mark at the end of th
 
 ```
 {
-name: "Bob
-city: "New York, America
+name: "Bobby Bob
+city: "New York, USA
 ```
 
 ## 2. String
