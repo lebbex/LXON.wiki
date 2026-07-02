@@ -39,6 +39,15 @@ long array: [
 
 ## 3. Char: **`'`**
 
+When you declare a char (single character string), the first character after the apostrophe/single quote (**`'`**) is treated as a string or char, depending on the programming language or framework. In JavaScript, it's a simple string. 
+
+It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefore, typing \G or \\\\ would return G and \ respectively.
+
+```
+{
+favorite letter: 'N
+```
+
 ## 4. Boolean
 
 ## 5. Number
@@ -54,3 +63,5 @@ long array: [
 ## 9. Linear Color: **`=`** or **`/`**
 
 ## 10. Binary: **`?`**
+
+### Chainable
