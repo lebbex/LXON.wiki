@@ -21,8 +21,8 @@ Value Type Definition: **`` ` ``** *or* **`^`**
 You can chain strings together (used in arrays) in order to make a list of strings less verbose. Simply, instead of adding a backtick at the start and end of each string, use a caret (**`^`**) to signal the end of a string and start of a new string immediately following the character. 
 ```
 {
-ugly array: [`I``love``lxon`
-sexy array: [`I^love^lxon`
+ugly array: [ `I` `love` `lxon`
+sexy array: [ `I^love^lxon`
 ```
 
 ## 3. Char
