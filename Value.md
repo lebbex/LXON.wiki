@@ -6,7 +6,7 @@ A value is a piece of stored data, and can be stored under 1 of 10 different typ
 
 ## 1. Full String
 
-Value Type Definition: **`"`**
+### Value Type Definition: **`"`**
 
 When you declare a full line string, everything until the end of the line is treated as part of the string. It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefore, typing \G or \\\\ would return G and \ respectively.
 
@@ -24,7 +24,7 @@ city: "New York, USA
 
 ## 2. String
 
-Value Type Definition: **`` ` ``** *or* **`^`**
+### Value Type Definition: **`` ` ``** *or* **`^`**
 
 When you declare a string, everything until the next backtick (**\`**) or caret (**^**) will be part of the string. It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefore, typing \G, \\\` or \\\\ would return G, \` and \ respectively.
 
@@ -43,32 +43,32 @@ long array: [
 
 ## 3. Char
 
-Value Type Definition: **`'`**
+### Value Type Definition: **`'`**
 
 ## 4. Boolean
 
-Value Type Definition: *`none`*
+### Value Type Definition: *`none`*
 
 ## 5. Number
 
-Value Type Definition: *`none`*
+### Value Type Definition: *`none`*
 
 ## 6. Date
 
-Value Type Definition: **`&`**
+### Value Type Definition: **`&`**
 
 ## 7. Keybind
 
-Value Type Definition: **`@`**
+### Value Type Definition: **`@`**
 
 ## 8. SRGB Color
 
-Value Type Definition: **`#`**
+### Value Type Definition: **`#`**
 
 ## 9. Linear Color
 
-Value Type Definition: **`=`** *or* **`/`**
+### Value Type Definition: **`=`** *or* **`/`**
 
 ## 10. Binary
 
-Value Type Definition: **`?`**
+### Value Type Definition: **`?`**
