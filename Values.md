@@ -116,6 +116,7 @@ There are three static values for numbers, each of which self-declared and requi
 * -Infinity: **`~`**
 
 ```
+{
 not a number: -
 pos infinity: +
 neg infinity: ~
