@@ -33,6 +33,7 @@ text: `First line with trailing quote"\nSecond line with trailing space `
 ### Chainable
 
 You can chain strings together (used in arrays) in order to make a list of strings less verbose. Simply, instead of adding a backtick at the start and end of each string, use a caret to signal the end of a string and start of a new string immediately following the character. 
+
 ```
 {
 huge array:[ `I` `love` `lxon`
@@ -213,7 +214,21 @@ time4: &T01:05:03.500
 
 ## 8. Keybind: **`@`**
 
+When you declare a keybind, everything until the next backtick (**\`**), caret (**^**), at (**`@`**) or until the end of the line (until newline) will be part of the keybind. It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefor, typing \G, \\@, \\\` or \\\\ would return G, @, \` and \\ respectively.
+
+```
+{
+jump: @spacebar` crouch: @left shift
+```
+
 ### Chainable
+
+You can chain keybinds together (used in arrays) in order to make a list of arrays less verbose. You can also chain a string directly after the keybind using the caret symbol.
+
+```
+{
+movement:[ @up_arrow@down_arrow@left_arrow@right_arrow^string`
+```
 
 ## 9. SRGB Color: **`#`**
 
