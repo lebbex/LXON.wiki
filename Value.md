@@ -28,7 +28,7 @@ You can chain strings together (used in arrays) in order to make a list of strin
 ```
 {
 tiny array: [ `I^love^lxon`
-med array: [ `I` `love` `lxon`
+med. array: [ `I` `love` `lxon`
 long array: [
     "I
     "love
