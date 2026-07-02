@@ -20,7 +20,7 @@ city: "New York, USA
 
 
 
-## 2. String: **`` ` ``** (*or*) **`^`**
+## 2. String: **`` ` ``** *or* **`^`**
 
 When you declare a string, everything until the next backtick (**\`**) or caret (**^**) will be part of the string. It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefore, typing \G, \\\` or \\\\ would return G, \` and \ respectively.
 
