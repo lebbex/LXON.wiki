@@ -18,17 +18,32 @@ Value Type Definition: **`` ` ``** *or* **`^`**
 
 ## 3. Char
 
+Value Type Definition: **`'`**
 
 ## 4. Boolean
 
+Value Type Definition: *`none`*
+
 ## 5. Number
+
+Value Type Definition: *`none`*
 
 ## 6. Date
 
+Value Type Definition: **`&`**
+
 ## 7. Keybind
+
+Value Type Definition: **`@`**
 
 ## 8. SRGB Color
 
+Value Type Definition: **`#`**
+
 ## 9. Linear Color
 
+Value Type Definition: **`=`** *or* **`/`**
+
 ## 10. Binary
+
+Value Type Definition: **`?`**
