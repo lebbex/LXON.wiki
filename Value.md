@@ -15,7 +15,7 @@ As advertised, it is unnecessary to add a double quotation mark at the end of th
 ```
 {
 name: "Bob
-quote: ""Jus' bobbin' 'round"
+quote: ""I'm just bobbing"
 ```
 
 
