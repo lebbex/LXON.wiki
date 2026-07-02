@@ -108,9 +108,9 @@ num2: -2.6e-3
 num3: .5e+10
 ```
 
-### Static Values
+### Static Numbers
 
-There are three static values for numbers:
+There are three static values for numbers, each of which self-declared and requiring no type definition:
 * NaN: **`-`**
 * +Infinity: **`+`**
 * -Infinity: **`~`**
