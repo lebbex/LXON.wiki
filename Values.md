@@ -114,7 +114,7 @@ num3: .5e+10
 ### Static Numbers
 
 There are three static values for numbers, each of which self-declared and requiring no type definition:
-* NaN: **`-`** (This is a dash, not an underscore)
+* NaN: **`-`** (dash, not an underscore)
 * +Infinity: **`+`**
 * -Infinity: **`~`**
 
@@ -130,7 +130,7 @@ neg infinity: ~
 ## 6. Special Value: **`_`** or **`%`**
 
 Special values are self-declared and require no type definition. They're static values. There are two special values:
-* Null: **`_`** (This is an underscore, not a dash)
+* Null: **`_`** (underscore)
 * Undefined: **`%`**
 
 ```
