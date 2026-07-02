@@ -4,9 +4,7 @@ A value is a piece of stored data, and can be stored under 1 of 10 different typ
 
 
 
-## 1. Full String
-
-### Type Definition: **`"`**
+## 1. Full String (**`"`**)
 
 When you declare a full line string, everything until the end of the line is treated as part of the string. It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefore, typing \G or \\\\ would return G and \ respectively.
 
@@ -22,9 +20,7 @@ city: "New York, USA
 
 
 
-## 2. String
-
-### Type Definition: **`` ` ``**  *or*  **`^`**
+## 2. String (**`` ` ``**) *or*  (**`^`**)
 
 When you declare a string, everything until the next backtick (**\`**) or caret (**^**) will be part of the string. It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefore, typing \G, \\\` or \\\\ would return G, \` and \ respectively.
 
