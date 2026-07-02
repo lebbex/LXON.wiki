@@ -50,12 +50,9 @@ It supports \n, \r, \t and \s, as well as \ being a general escape character ser
 favorite letter: 'N
 ```
 
-## 4. Boolean
+## 4. Boolean: **`$`** or **`!`**
 
 Booleans are self-declared and require no type definition. They're static values.
-
-### true: **`$`**
-### false: **`!`**
 
 ```
 {
@@ -66,12 +63,9 @@ is coolest: $
 
 Numbers are self-declared and require no type definition.
 
-## 6. Special Values
+## 6. Special Values: **`_`** or **`%`**
 
 Special values are self-declared and require no type definition. There are two special value types.
-
-### null: **`_`**
-### undefined: **`%`**
 
 
 
