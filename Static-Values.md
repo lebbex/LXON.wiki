@@ -12,6 +12,6 @@ Static value types are value types that don't actually take in data. All they do
 
 ### NaN: **`-`**
 
-### +Infinity: **`+`**
+### Pos. Infinity: **`+`**
 
-### -Infinity: **`~`**
+### Neg. Infinity: **`~`**
