@@ -2,6 +2,8 @@
 
 A value is a piece of stored data, and can be stored under 1 of 10 different types. Do not get values mixed up with [typed keys](https://github.com/lebbex/LXON/wiki/Typed-Keys).
 
+
+
 ## 1. Full String
 
 Value Type Definition: **`"`**
@@ -18,13 +20,17 @@ name: "Bobby Bob
 city: "New York, USA
 ```
 
+
+
 ## 2. String
 
 Value Type Definition: **`` ` ``** *or* **`^`**
 
+When you declare a string, everything until the next backtick (**`**) or caret (**^**) will be part of the string. It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefore, typing \G, \` or \\ would return G, ` and \ respectively.
+
 ### String Chaining
 
-You can chain strings together (used in arrays) in order to make a list of strings less verbose. Simply, instead of adding a backtick at the start and end of each string, use a caret (**`^`**) to signal the end of a string and start of a new string immediately following the character. 
+You can chain strings together (used in arrays) in order to make a list of strings less verbose. Simply, instead of adding a backtick at the start and end of each string, use a caret to signal the end of a string and start of a new string immediately following the character. 
 ```
 {
 tiny array: [ `I^love^lxon`
