@@ -22,11 +22,11 @@ You can chain strings together (used in arrays) in order to make a list of strin
 
 This reduces arrays from:
 
-```[`hello``world`
+``` [`hello``world`
 
 to:
 
-``[`hello^world`
+`` [`hello^world`
 
 ## 3. Char
 
