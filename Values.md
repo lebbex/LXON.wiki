@@ -140,6 +140,77 @@ undefined: %
 
 ## 7. Date: **`&`**
 
+Dates mimic variations of the ISO standard. 
+
+If the first character after the declaration is a number, then it reads using the date parser code block. Otherwise, it tests if the first character is a T, at which point it skips to using the time parser code block.
+
+### Year/Unix Timestamp
+
+If the first number is over 11 digits long (12+), it assumes it's looking at a millisecond timestamp and returns the date as a Unix Timestamp.
+
+If the first number is over 7 digits long (8+), it assumes it's looking at a seconds timestamp and returns the date as such.
+
+Otherwise, it reads the first number as a year. However, if the year is less then 3 digits long (1 or 2), it assumes a 21st century abbreviation and adds 2000. So, in the rare case you may want to represent, for instance, the year 50, you would have to type it out as 050 otherwise it would read 50 as 2050.
+
+If it had read the number as a year, it then moves onto looking for the week or month, and if that fails, it looks for the time instead.
+
+```
+{
+# Same dates as both examples below
+unix milsec: &1782864000000
+unix second: &1782864000
+simple year: &2026
+21cent year: &26
+```
+
+### Week
+
+If, following the year, is the character **`W`**, then it will read the number following as the week of the year. If after that number is a **`-`**, then it will read the number following that as the day of the week, starting from 1 being Monday.
+
+It then moves onto looking for the time.
+
+```
+{
+# Same date as example above and below
+date: &2026-W27-3
+```
+
+### Month
+
+If, following the year, is the character **`-`**, then it will read the number following as the month of the year, starting from 1 being December. If after that number is another **`-`**, then it reads the following number as the day of the month, where 1 is the first day of the month.
+
+It then moves onto looking for the time.
+
+```
+{
+# Same date as examples above
+date: &2026-07-01
+```
+
+### Time
+
+If the first character is a **`T`**, then it will read the number following as the hour of the day, where 0 is 12am, 1 is 1am and 16 is 4pm of the same day. 24 is 12am of the next day.
+
+If, following this number, which can be either 1 or 2 digits long, is a **`:`**, then it will read the following number as the minutes of the hour.
+
+If, following this number, which can also be either 1 or 2 digits long, is another **`:`**, then it will read the following number as the seconds of the minute.
+
+If, following this number, which can also be either 1 or 2 digits long, is a **`.`**, then it will read the following number as the milliseconds of the second. It reads it as the decimals to the second, so `.5` doesn't mean 5 milliseconds, it means half a second.
+
+```
+{
+date1: &2026-07-01T12:30:05
+date2: &T12:30:05.025
+
+# These all represent 1:05am and 3.5 seconds
+time1: &T01:05:03.5
+time2: &T1:05:03.5
+time3: &T01:5:3.50
+time4: &T01:05:03.500
+```
+
+
+
 ## 8. Keybind: **`@`**
 
 ### Chainable
