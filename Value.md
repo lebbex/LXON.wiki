@@ -51,6 +51,6 @@ long array: [
 
 ## 8. SRGB Color: **`#`**
 
-## 9. Linear Color: **`=`** (*or*) **`/`**
+## 9. Linear Color: **`=`** or **`/`**
 
 ## 10. Binary: **`?`**
