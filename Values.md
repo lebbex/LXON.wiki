@@ -72,6 +72,8 @@ false: !
 
 Numbers are self-declared and require no type definition.
 
+### Regular Numbers
+
 To write a number, you just write the number as is, with a negative sign in the case of negative numbers. Decimal numbers are allowed as well.
 
 Positive numbers must never have a plus at the beginning (reason given at the end of this section).
