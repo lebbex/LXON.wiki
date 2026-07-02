@@ -1,6 +1,6 @@
 # Definition
 
-A value is a piece of stored data, and can be stored under 1 of 10 different types:
+A value is a piece of stored data, and can be stored under 1 of 10 different types. Do not get values mixed up with typed keys.
 
 ## Full String
 
