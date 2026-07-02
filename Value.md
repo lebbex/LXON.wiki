@@ -4,7 +4,7 @@ A value is a piece of stored data, and can be stored under 1 of 10 different typ
 
 
 
-## **1. Full String**
+## 1. Full String
 
 ### Type Definition: **`"`**
 
@@ -22,7 +22,7 @@ city: "New York, USA
 
 
 
-## **2. String**
+## 2. String
 
 ### Type Definition: **`` ` ``**  *or*  **`^`**
 
