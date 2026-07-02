@@ -14,9 +14,8 @@ As advertised, it is unnecessary to add a double quotation mark at the end of th
 
 ```
 {
-name: "Bobby Bob
-city: "New York, USA
-quote: ""It's Bobby Bob yall"
+name: "Bob
+quote: ""Jus' bobbin' 'round"
 ```
 
 
@@ -24,6 +23,12 @@ quote: ""It's Bobby Bob yall"
 ## 2. String: **`` ` ``** or **`^`**
 
 When you declare a string, everything until the next backtick (**\`**) or caret (**^**) will be part of the string. It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefore, typing \G, \\\` or \\\\ would return G, \` and \ respectively.
+
+```
+{
+name: `Joe`
+quote: `"I'm just joe'ing"`
+```
 
 ### Chainable
 
