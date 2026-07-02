@@ -28,7 +28,7 @@ city: "New York, USA
 
 When you declare a string, everything until the next backtick (**\`**) or caret (**^**) will be part of the string. It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefore, typing \G, \\\` or \\\\ would return G, \` and \ respectively.
 
-### String Chaining
+### Chainable
 
 You can chain strings together (used in arrays) in order to make a list of strings less verbose. Simply, instead of adding a backtick at the start and end of each string, use a caret to signal the end of a string and start of a new string immediately following the character. 
 ```
@@ -60,6 +60,8 @@ long array: [
 ## 7. Keybind
 
 ### Type Definition: **`@`**
+
+### Chainable
 
 ## 8. SRGB Color
 
