@@ -52,18 +52,39 @@ favorite letter: 'N
 
 ## 4. Boolean
 
+Booleans are self-declared and require no type definition. They're static values.
+
+### true: **`$`**
+### false: **`!`**
+
+```
+{
+is coolest: $
+```
+
 ## 5. Number
 
-## 6. Date: **`&`**
+Numbers are self-declared and require no type definition.
 
-## 7. Keybind: **`@`**
+## 6. Special Values
+
+Special values are self-declared and require no type definition. There are two special value types.
+
+### null: **`_`**
+### undefined: **`%`**
+
+
+
+## 7. Date: **`&`**
+
+## 8. Keybind: **`@`**
 
 ### Chainable
 
-## 8. SRGB Color: **`#`**
+## 9. SRGB Color: **`#`**
 
-## 9. Linear Color: **`=`** or **`/`**
+## 10. Linear Color: **`=`** or **`/`**
 
-## 10. Binary: **`?`**
+## 11. Binary: **`?`**
 
 ### Chainable
