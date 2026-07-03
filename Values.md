@@ -259,7 +259,7 @@ array:[ #00 #ffffff `string`
 
 There are two ways of declaring a linear color. Both create the same base linear color value type, but with different precision and capability.
 
-### 8 Bit: **`=`**
+### [8 Bit](https://github.com/lebbex/LXON/wiki/Values#8-bit-): **`=`**
 
 When you declare a linear color using the equals symbol (**`=`**), every subsequent hexadecimal character (0-9 or a-f) is read. The first non-hexadecimal character it finds, it ends reading and returns the linear color based off what it has read. 
 
@@ -274,7 +274,7 @@ color: =4a90e280
 array:[ =00 =ffffff `string`
 ```
 
-### 16 Bit: **`/`**
+### [16 Bit](https://github.com/lebbex/LXON/wiki/Values#16-bit-): **`/`**
 
 When you declare a linear color using the slash symbol (**`/`**), every subsequent number (0-9) is read. If following it is a comma, it will start reading the number for the next channel. Otherwise, it ends reading the linear color and returns what it has for now.
 
