@@ -50,9 +50,9 @@ Dynamic values are values that take in data. They use a value type declaration s
 
 ### [SRGB Color](https://github.com/lebbex/LXON/wiki/Values#9-srgb-color-): `#`
 
-### Linear Color (HEX): `=`
+### [Linear Color (8bit)](https://github.com/lebbex/LXON/wiki/Values#8-bit-): `=`
 
-### Linear Color (HDR): `/`
+### [Linear Color (16bit)](https://github.com/lebbex/LXON/wiki/Values#16-bit-): `/`
 
 ### [Enum](https://github.com/lebbex/LXON/wiki/Values#11-enum-): `*`
 
