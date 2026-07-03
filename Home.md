@@ -56,4 +56,4 @@ Dynamic values are values that take in data. They use a value type declaration s
 
 #### [Enum](https://github.com/lebbex/LXON/wiki/Values#11-enum-): `*`
 
-#### [Binary](https://github.com/lebbex/LXON/wiki/Values#12-binary-): `?`
+* #### [Binary](https://github.com/lebbex/LXON/wiki/Values#12-binary-): `?`
