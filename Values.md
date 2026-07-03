@@ -4,7 +4,7 @@ A value is a piece of stored data, and can be stored under 1 of 11 different typ
 
 
 
-## 1. Full String: **`"`**
+## 1. [Full String](https://github.com/lebbex/LXON/wiki/Values#1-full-string-): **`"`**
 
 When you declare a full line string, everything until the end of the line is treated as part of the string. It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefore, typing \G or \\\\ would return G and \ respectively.
 
@@ -20,7 +20,7 @@ text: "First line with trailing quote"\nSecond line with trailing space\s
 
 
 
-## 2. String: **`` ` ``** or **`^`**
+## 2. [String](https://github.com/lebbex/LXON/wiki/Values#2-string--or-): **`` ` ``** or **`^`**
 
 When you declare a string, everything until the next backtick (**\`**) or caret (**^**) will be part of the string. It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefore, typing \G, \\\` or \\\\ would return G, \` and \ respectively.
 
@@ -42,7 +42,7 @@ tiny array:[ `I^love^lxon`
 
 
 
-## 3. Char: **`'`**
+## 3. [Char](https://github.com/lebbex/LXON/wiki/Values#3-char-): **`'`**
 
 When you declare a char (single character string), the first character after the apostrophe/single quote (**`'`**) is treated as a string or char, depending on the programming language or framework. In JavaScript, it's a simple string. 
 
@@ -55,7 +55,7 @@ favorite letter: 'N
 
 
 
-## 4. Boolean: **`$`** or **`!`**
+## 4. [Boolean](https://github.com/lebbex/LXON/wiki/Values#4-boolean--or-): **`$`** or **`!`**
 
 Booleans are self-declared and require no type definition. They're static values.
 
@@ -69,7 +69,7 @@ false: !
 
 
 
-## 5. Number
+## 5. [Number](https://github.com/lebbex/LXON/wiki/Values#5-number)
 
 Numbers are self-declared and require no type definition.
 
@@ -127,7 +127,7 @@ neg infinity: ~
 
 
 
-## 6. Special Value: **`_`** or **`%`**
+## 6. [Special Value](https://github.com/lebbex/LXON/wiki/Values#6-special-value-_-or-): **`_`** or **`%`**
 
 Special values are self-declared and require no type definition. They're static values. There are two special values:
 * Null: **`_`**
@@ -141,7 +141,7 @@ undefined: %
 
 
 
-## 7. Date: **`&`**
+## 7. [Date](https://github.com/lebbex/LXON/wiki/Values#7-date-): **`&`**
 
 Dates mimic variations of the ISO standard. 
 
@@ -214,7 +214,7 @@ time4: &T01:05:03.500
 
 
 
-## 8. Keybind: **`@`**
+## 8. [Keybind](https://github.com/lebbex/LXON/wiki/Values#8-keybind-): **`@`**
 
 When you declare a keybind, everything until the next backtick (**\`**), caret (**^**), at (**`@`**), asterik (**`\*`**), question mark (**`?`**) or until the end of the line (until newline) will be part of the returned keybind. 
 
@@ -238,17 +238,17 @@ k-binary:[ @keybind?32e5 fa24
 
 
 
-## 9. SRGB Color: **`#`**
+## 9. [SRGB Color](https://github.com/lebbex/LXON/wiki/Values#9-srgb-color-): **`#`**
 
 When you declare a 
 
 
 
-## 10. Linear Color: **`=`** or **`/`**
+## 10. [Linear Color](https://github.com/lebbex/LXON/wiki/Values#10-linear-color--or-): **`=`** or **`/`**
 
 
 
-## 11. Enum: **`*`**
+## 11. [Enum](https://github.com/lebbex/LXON/wiki/Values#11-enum-): **`*`**
 
 When you declare a enum, everything until the first colon is considered the enum type. Afterwards, everything until the next backtick (**\`**), caret (**^**), at (**`@`**), asterik (**`\*`**), question mark (**`?`**) or until the end of the line (until newline) will be part of the returned enum member (also known as enum constant). 
 
@@ -272,7 +272,7 @@ e-binary:[ *state:online?32e5 fa24
 
 
 
-## 12. Binary: **`?`**
+## 12. [Binary](https://github.com/lebbex/LXON/wiki/Values#12-binary-): **`?`**
 
 When you declare a binary field, every subsequent hexadecimal character (0-9 or a-f) or space character is treated as part of the value, spaces being skipped obviously. The first non-hexadecimal character marks the end of the binary field and start of the next field.
 
