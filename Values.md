@@ -249,6 +249,11 @@ When you declare a
 
 When you declare a enum, everything until the first colon is considered the enum type. Afterwards, everything until the next backtick (**\`**), caret (**^**), at (**`@`**), asterik (**`\*`**) or until the end of the line (until newline) will be part of the enum member (also known as enum constant). It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefor, typing \G, \\\*, \\\` or \\\\ would return G, \*, \` and \\ respectively.
 
+```
+{
+self: *state:online` friend: *state:offline
+```
+
 ### Chainable
 
 You can chain enums together (used in arrays) in order to it less verbose. You can also chain a string directly after the enum using the caret symbol, or a keybind using the at symbol.
