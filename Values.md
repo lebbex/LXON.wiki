@@ -240,11 +240,57 @@ k-binary:[ @keybind?32e5 fa24
 
 ## 9. [SRGB Color](https://github.com/lebbex/LXON/wiki/Values#9-srgb-color-): **`#`**
 
-When you declare a 
+When you declare a SRGB color, every subsequent hexadecimal character (0-9 or a-f) is read. The first non-hexadecimal character it finds, it ends reading and returns the SRGB color based off what it has read. 
+
+If, for instance, all it read was #ff, then the green channel will be at 100%, while all other channels are 0% (excluding alpha which is also at 100% by default). Therefore, to store the color yellow as an example, you can simply type `#ffff` and the parser will understand how to read it fully.
+
+SRGB color is limited to 4 bytes (1 per channel).
+
+```
+{
+# Same example for all colors
+color: #92c6f280
+array:[ #00 #ffffff `string`
+```
 
 
 
-## 10. [Linear Color](https://github.com/lebbex/LXON/wiki/Values#10-linear-color--or-): **`=`** or **`/`**
+## 10. [Linear Color](https://github.com/lebbex/LXON/wiki/Values#10-linear-color--or-)
+
+There are two ways of declaring a linear color. Both create the same base linear color value type, but with different precision and capability.
+
+#### 8 Bit: **`=`**
+
+When you declare a linear color using the equals symbol (**`=`**), every subsequent hexadecimal character (0-9 or a-f) is read. The first non-hexadecimal character it finds, it ends reading and returns the linear color based off what it has read. 
+
+If, for instance, all it read was #ff, then the green channel will be at 100%, while all other channels are 0% (excluding alpha which is also at 100% by default). Therefore, to store the color yellow as an example, you can simply type `#ffff` and the parser will understand how to read it fully.
+
+8 bit linear color is limited to 4 bytes (1 per channel).
+
+```
+{
+# Same example for all colors
+color: =4a90e280
+array:[ =00 =ffffff `string`
+```
+
+### 16 Bit: **`/`**
+
+When you declare a linear color using the slash symbol (**`/`**), every subsequent number (0-9) is read. If following it is a comma, it will start reading the number for the next channel. Otherwise, it ends reading the linear color and returns what it has for now.
+
+It repeats this until all 4 channels are read. 16 bit linear color is limited to 8 bytes (2 per channel) and stores the channel information under integers representing a fraction of 65535. Therefore, to have 100% of a channel, you need to type `65535` for that channel.
+
+Every channel defaults at 0, except for the alpha channel which, identically to the other color types, defaults at 65535 (100% opaque).
+
+To store the color yellow as an example, you can simply type `/65535,65535` and the parser will understand how to read it fully.
+
+```
+{
+# Same example for all colors
+color: /18944,36864,57856
+array:[ /0 /65535,65535,65535 `string`
+```
+
 
 
 
