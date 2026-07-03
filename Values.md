@@ -216,7 +216,7 @@ time4: &T01:05:03.500
 
 ## 8. Keybind: **`@`**
 
-When you declare a keybind, everything until the next backtick (**\`**), caret (**^**), at (**`@`**) or until the end of the line (until newline) will be part of the keybind. It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefor, typing \G, \\@, \\\` or \\\\ would return G, @, \` and \\ respectively.
+When you declare a keybind, everything until the next backtick (**\`**), caret (**^**), at (**`@`**), asterik (**`\*`**) or until the end of the line (until newline) will be part of the keybind. It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefor, typing \G, \\@, \\\` or \\\\ would return G, @, \` and \\ respectively.
 
 ```
 {
@@ -225,18 +225,23 @@ jump: @spacebar` crouch: @left shift
 
 ### Chainable
 
-You can chain keybinds together (used in arrays) in order to make a list of arrays less verbose. You can also chain a string directly after the keybind using the caret symbol.
+You can chain keybinds together (used in arrays) in order to make a list of arrays less verbose. You can also chain a string directly after the keybind using the caret symbol, or a enum using the asterik.
 
 ```
 {
 movement:[ @up_arrow@down_arrow@left_arrow@right_arrow^string`
+bind-enum:[ @keybind*enum:member
 ```
 
 ## 9. SRGB Color: **`#`**
 
+When you declare a 
+
 ## 10. Linear Color: **`=`** or **`/`**
 
 ## 11. Enum: **`*`**
+
+When you declare a enum, everything until the first colon is considered the enum type. Afterwards, everything until the next backtick (**\`**), caret (**^**), at (**`@`**), asterik (**`\*`**) or until the end of the line (until newline) will be part of the enum member (also known as enum constant). It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefor, typing \G, \\\*, \\\` or \\\\ would return G, \*, \` and \\ respectively.
 
 ## 12. Binary: **`?`**
 
