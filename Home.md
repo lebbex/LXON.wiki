@@ -22,15 +22,13 @@ Static value are values that don't actually take in data. All they do is define 
 
 * #### [False](https://github.com/lebbex/LXON/wiki/Values#4-boolean--or-): `!`
 
-* #### [Null](https://github.com/lebbex/LXON/wiki/Values#6-special-value-_-or-): `_`
+* #### [Null](https://github.com/lebbex/LXON/wiki/Values#6-special-value-_-or-): `~`
 
-* #### [Undefined](https://github.com/lebbex/LXON/wiki/Values#6-special-value-_-or-): `%`
+* #### [Undefined](https://github.com/lebbex/LXON/wiki/Values#6-special-value-_-or-): `_`
 
 * #### [NaN](https://github.com/lebbex/LXON/wiki/Values#static-numbers): `-`
 
-* #### [Pos. Infinity](https://github.com/lebbex/LXON/wiki/Values#static-numbers): `+`
-
-* #### [Neg. Infinity](https://github.com/lebbex/LXON/wiki/Values#static-numbers): `~`
+* #### [Infinity](https://github.com/lebbex/LXON/wiki/Values#static-numbers): `%`
 
 ## Dynamic Values
 
