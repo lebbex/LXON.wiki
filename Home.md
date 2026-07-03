@@ -18,42 +18,42 @@ Containers are a way to organize or structure data. They contain a list of value
 
 Static value are values that don't actually take in data. All they do is define a certain set value based off the value type definition symbol. Here is a cheat sheet list of all static values and their respective characters:
 
-### True: `$`
+### [True](https://github.com/lebbex/LXON/wiki/Values#4-boolean--or-): `$`
 
-### False: `!`
+### [False](https://github.com/lebbex/LXON/wiki/Values#4-boolean--or-): `!`
 
-### Null: `_`
+### [Null](https://github.com/lebbex/LXON/wiki/Values#6-special-value-_-or-): `_`
 
-### Undefined: `%`
+### [Undefined](https://github.com/lebbex/LXON/wiki/Values#6-special-value-_-or-): `%`
 
-### NaN: `-`
+### [NaN](https://github.com/lebbex/LXON/wiki/Values#static-numbers): `-`
 
-### Pos. Infinity: `+`
+### [Pos. Infinity](https://github.com/lebbex/LXON/wiki/Values#static-numbers): `+`
 
-### Neg. Infinity: `~`
+### [Neg. Infinity](https://github.com/lebbex/LXON/wiki/Values#static-numbers): `~`
 
 ## Dynamic Values
 
 Dynamic values are values that take in data. They use a value type declaration symbol at the start, or are self defined in certain cases. Here is a cheat sheet list of all dynamic values and their respective declaration characters:
 
-### Full String: `"`
+### [Full String](https://github.com/lebbex/LXON/wiki/Values#1-full-string-): `"`
 
-### String: `` ` ``
+### [String](https://github.com/lebbex/LXON/wiki/Values#2-string--or-): `` ` ``
 
-### Char: `'`
+### [Char](https://github.com/lebbex/LXON/wiki/Values#3-char-): `'`
 
-### Number: `*self-declared*`
+### [Number](https://github.com/lebbex/LXON/wiki/Values#5-number): `*self-declared*`
 
-### Date: `&`
+### [Date](https://github.com/lebbex/LXON/wiki/Values#7-date-): `&`
 
-### Keybind: `@`
+### [Keybind](https://github.com/lebbex/LXON/wiki/Values#8-keybind-): `@`
 
-### SRGB Color (HEX): `#`
+### [SRGB Color](https://github.com/lebbex/LXON/wiki/Values#9-srgb-color-): `#`
 
 ### Linear Color (HEX): `=`
 
 ### Linear Color (HDR): `/`
 
-### Enum: `*`
+### [Enum](https://github.com/lebbex/LXON/wiki/Values#11-enum-): `*`
 
-### Binary: `?`
+### [Binary](https://github.com/lebbex/LXON/wiki/Values#12-binary-): `?`
