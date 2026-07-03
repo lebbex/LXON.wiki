@@ -130,7 +130,7 @@ neg infinity: ~
 ## 6. Special Value: **`_`** or **`%`**
 
 Special values are self-declared and require no type definition. They're static values. There are two special values:
-* Null: **`_`** (underscore)
+* Null: **`_`**
 * Undefined: **`%`**
 
 ```
