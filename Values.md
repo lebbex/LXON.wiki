@@ -83,9 +83,9 @@ Numbers cannot contain anything other then the number, and they end at the first
 
 ```
 {
-pos. num: 500
-neg. num: -50
-dec. num: -3.1416
+pos: 500
+neg: -50
+dec: -3.1416
 ```
 
 ### Decimal Numbers
