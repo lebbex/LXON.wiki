@@ -10,40 +10,40 @@ Static value are values that don't actually take in data. All they do is define 
 
 ### False: `!`
 
-### Null: **`_`**
+### Null: `_`
 
-### Undefined: **`%`**
+### Undefined: `%`
 
-### NaN: **`-`**
+### NaN: `-`
 
-### Pos. Infinity: **`+`**
+### Pos. Infinity: `+`
 
-### Neg. Infinity: **`~`**
+### Neg. Infinity: `~`
 
 ## Dynamic Values
 
 Dynamic values are values that take in data. They use a value type declaration symbol at the start, or are self defined in certain cases. Here is a cheat sheet list of all dynamic values and their respective declaration characters:
 
-### Full String: **`"`**
+### Full String: `"`
 
-### String: **`` ` ``**
+### String: `` ` ``
 
-### Char: **`'`**
+### Char: `'`
 
-### Number: *`self-defined`*
+### Number: `*self-defined*`
 
-### Date: **`&`**
+### Date: `&`
 
-### Keybind: **`@`**
+### Keybind: `@`
 
-### SRGB Color: **`#`**
+### SRGB Color: `#`
 
-### Linear Color: **`=`**
+### Linear Color: `=`
 
-### Linear Color (HDR): **`/`**
+### Linear Color (HDR): `/`
 
-### Enum: **`\*`**
+### Enum: `\*`
 
-### Binary: **`?`**
+### Binary: `?`
 
 # Containers
