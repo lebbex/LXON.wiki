@@ -299,7 +299,7 @@ Since binary fields end at the first non-hexadecimal character or space, you can
 
 ```
 {
-array1:[ ?abab ?1020 @keybind
+array1:[ ?abab *enum:cat` ?1020 @keybind
 array2:[ ?01 ^str1`
 array3:[ ?02` `str2`
 ```
