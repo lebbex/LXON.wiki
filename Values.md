@@ -216,7 +216,9 @@ time4: &T01:05:03.500
 
 ## 8. Keybind: **`@`**
 
-When you declare a keybind, everything until the next backtick (**\`**), caret (**^**), at (**`@`**), asterik (**`\*`**) or until the end of the line (until newline) will be part of the keybind. It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefor, typing \G, \\@, \\\` or \\\\ would return G, @, \` and \\ respectively.
+When you declare a keybind, everything until the next backtick (**\`**), caret (**^**), at (**`@`**), asterik (**`\*`**), question mark (**`?`**) or until the end of the line (until newline) will be part of the returned keybind. 
+
+It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefor, typing \G, \\@, \\\` or \\\\ would return G, @, \` and \\ respectively.
 
 ```
 {
@@ -231,6 +233,7 @@ You can chain keybinds together (used in arrays) in order to make a list of arra
 {
 movement:[ @up_arrow@down_arrow@left_arrow@right_arrow^string`
 bind-enum:[ @keybind*enum:member
+k-binary:[ @keybind?32e5 fa24
 ```
 
 
@@ -247,7 +250,9 @@ When you declare a
 
 ## 11. Enum: **`*`**
 
-When you declare a enum, everything until the first colon is considered the enum type. Afterwards, everything until the next backtick (**\`**), caret (**^**), at (**`@`**), asterik (**`\*`**) or until the end of the line (until newline) will be part of the enum member (also known as enum constant). It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefor, typing \G, \\\*, \\\` or \\\\ would return G, \*, \` and \\ respectively.
+When you declare a enum, everything until the first colon is considered the enum type. Afterwards, everything until the next backtick (**\`**), caret (**^**), at (**`@`**), asterik (**`\*`**), question mark (**`?`**) or until the end of the line (until newline) will be part of the returned enum member (also known as enum constant). 
+
+It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefor, typing \G, \\\*, \\\` or \\\\ would return G, \*, \` and \\ respectively.
 
 ```
 {
@@ -256,12 +261,13 @@ self: *state:online` friend: *state:offline
 
 ### Chainable
 
-You can chain enums together (used in arrays) in order to it less verbose. You can also chain a string directly after the enum using the caret symbol, or a keybind using the at symbol.
+You can chain enums together (used in arrays) in order to it less verbose. You can also chain a string directly after the enum using the caret symbol, a keybind using the at symbol, or binary using the question mark.
 
 ```
 {
 categories:[ *weapon:sword*weapon:hammer^string`
 enum-bind:[ *enum:member@keybind
+e-binary:[ *state:online?32e5 fa24
 ```
 
 
