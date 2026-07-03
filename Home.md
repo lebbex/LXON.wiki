@@ -2,13 +2,13 @@
 
 Containers are a way to organize or structure data. They contain a list of values, organized either as is, or by key. Here is a cheat sheet of all containers and their respective declaration characters:
 
-### [Object](https://github.com/lebbex/LXON/wiki/Objects): `{}`
+### [Object](https://github.com/lebbex/LXON/wiki/Object): `{}`
 
-### [Array](https://github.com/lebbex/LXON/wiki/Arrays): `[]`
+### [Array](https://github.com/lebbex/LXON/wiki/Array): `[]`
 
-### [Map](https://github.com/lebbex/LXON/wiki/Maps): `()`
+### [Map](https://github.com/lebbex/LXON/wiki/Map): `()`
 
-### [Doodad](https://github.com/lebbex/LXON/wiki/Doodads): `*self-declared*`
+### [Doodad](https://github.com/lebbex/LXON/wiki/Doodad): `*self-declared*`
 
 # Values
 
