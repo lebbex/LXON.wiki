@@ -36,9 +36,9 @@ Dynamic values are values that take in data. They use a value type declaration s
 
 ### Keybind: `@`
 
-### SRGB Color: `#`
+### SRGB Color (HEX): `#`
 
-### Linear Color: `=`
+### Linear Color (HEX): `=`
 
 ### Linear Color (HDR): `/`
 
