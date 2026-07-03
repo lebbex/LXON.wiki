@@ -22,11 +22,11 @@ text: "First line with trailing quote"\nSecond line with trailing space\s
 
 ## 2. [String](https://github.com/lebbex/LXON/wiki/Values#2-string--or-): **`` ` ``** or **`^`**
 
-When you declare a string, everything until the next backtick (**\`**) or caret (**^**) will be part of the string. It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefore, typing \G, \\\` or \\\\ would return G, \` and \ respectively.
+When you declare a string, everything until the next backtick (**\`**), caret (**^**) or newline will be part of the string. It supports \n, \r, \t and \s, as well as \ being a general escape character serving to return the character after it as literal. Therefore, typing \G, \\\` or \\\\ would return G, \` and \ respectively.
 
 ```
 {
-name: `Joe`
+name: `Joe
 text: `First line with trailing quote"\nSecond line with trailing space `
 ```
 
@@ -37,7 +37,7 @@ You can chain strings together (used in arrays) in order to make a list of strin
 ```
 {
 huge array:[ `I` `love` `lxon`
-tiny array:[ `I^love^lxon`
+tiny array:[ `I^love^lxon
 ```
 
 
