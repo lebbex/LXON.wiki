@@ -1,3 +1,15 @@
+# Containers
+
+Containers are a way to organize or structure data. They contain a list of values, organized either as is, or by key. Here is a cheat sheet of all containers and their respective declaration characters:
+
+### Object: `{}`
+
+### Array: `[]`
+
+### Map: `()`
+
+### Doodad: `*self-declared*`
+
 # Values
 
 [View all values and their syntax](https://github.com/lebbex/LXON/wiki/Values)
@@ -30,7 +42,7 @@ Dynamic values are values that take in data. They use a value type declaration s
 
 ### Char: `'`
 
-### Number: `*self-defined*`
+### Number: `*self-declared*`
 
 ### Date: `&`
 
@@ -45,5 +57,3 @@ Dynamic values are values that take in data. They use a value type declaration s
 ### Enum: `*`
 
 ### Binary: `?`
-
-# Containers
