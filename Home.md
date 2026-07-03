@@ -8,7 +8,7 @@ Containers are a way to organize or structure data. They contain a list of value
 
 ### [Map](https://github.com/lebbex/LXON/wiki/Map): `()`
 
-### [Doodad](https://github.com/lebbex/LXON/wiki/Doodad): `_self-declared_`
+### [Doodad](https://github.com/lebbex/LXON/wiki/Doodad): _`self-declared`_
 
 # Values
 
