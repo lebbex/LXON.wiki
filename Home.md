@@ -8,7 +8,7 @@ Containers are a way to organize or structure data. They contain a list of value
 
 ### [Map](https://github.com/lebbex/LXON/wiki/Map): `()`
 
-### [Doodad](https://github.com/lebbex/LXON/wiki/Doodad): `*self-declared*`
+### [Doodad](https://github.com/lebbex/LXON/wiki/Doodad): `_self-declared_`
 
 # Values
 
@@ -42,7 +42,7 @@ Dynamic values are values that take in data. They use a value type declaration s
 
 ### [Char](https://github.com/lebbex/LXON/wiki/Values#3-char-): `'`
 
-### [Number](https://github.com/lebbex/LXON/wiki/Values#5-number): `*self-declared*`
+### [Number](https://github.com/lebbex/LXON/wiki/Values#5-number): `_self-declared_`
 
 ### [Date](https://github.com/lebbex/LXON/wiki/Values#7-date-): `&`
 
