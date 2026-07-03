@@ -259,7 +259,7 @@ array:[ #00 #ffffff `string`
 
 There are two ways of declaring a linear color. Both create the same base linear color value type, but with different precision and capability.
 
-#### 8 Bit: **`=`**
+### 8 Bit: **`=`**
 
 When you declare a linear color using the equals symbol (**`=`**), every subsequent hexadecimal character (0-9 or a-f) is read. The first non-hexadecimal character it finds, it ends reading and returns the linear color based off what it has read. 
 
