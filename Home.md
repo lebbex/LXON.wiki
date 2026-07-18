@@ -26,7 +26,7 @@ Static value are values that don't actually take in data. All they do is define 
 
 * #### [Undefined](https://github.com/lebbex/LXON/wiki/Values#6-special-value-_-or-): `_`
 
-* #### [NaN](https://github.com/lebbex/LXON/wiki/Values#static-numbers): `-`
+* #### [NaN](https://github.com/lebbex/LXON/wiki/Values#static-numbers): `-` or `+` *with nothing after
 
 * #### [Pos. Infinity](https://github.com/lebbex/LXON/wiki/Values#static-numbers): `%`
 
