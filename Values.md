@@ -242,7 +242,7 @@ k-binary:[ @keybind?32e5 fa24
 
 When you declare a SRGB color, every subsequent hexadecimal character (0-9 or a-f) is read. The first non-hexadecimal character it finds, it ends reading and returns the SRGB color based off what it has read. 
 
-If, for instance, all it read was #ff, then the green channel will be at 100%, while all other channels are 0% (excluding alpha which is also at 100% by default). Therefore, to store the color yellow as an example, you can simply type `#ffff` and the parser will understand how to read it fully.
+If, for instance, all it read was #ff, then the red channel will be at 100%, while all other channels are 0% (excluding alpha which is also at 100% by default). Therefore, to store the color yellow as an example, you can simply type `#ffff` and the parser will understand how to read it fully.
 
 SRGB color is limited to 4 bytes (1 per channel).
 
@@ -263,7 +263,7 @@ There are two ways of declaring a linear color. Both create the same base linear
 
 When you declare a linear color using the equals symbol (**`=`**), every subsequent hexadecimal character (0-9 or a-f) is read. The first non-hexadecimal character it finds, it ends reading and returns the linear color based off what it has read. 
 
-If, for instance, all it read was #ff, then the green channel will be at 100%, while all other channels are 0% (excluding alpha which is also at 100% by default). Therefore, to store the color yellow as an example, you can simply type `#ffff` and the parser will understand how to read it fully.
+If, for instance, all it read was #ff, then the red channel will be at 100%, while all other channels are 0% (excluding alpha which is also at 100% by default). Therefore, to store the color yellow as an example, you can simply type `#ffff` and the parser will understand how to read it fully.
 
 8 bit linear color is limited to 4 bytes (1 per channel).
 
