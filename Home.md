@@ -1,1 +1,1 @@
-https://lxon.lebbex.com/doc
+The LXON documentation has been moved to the official LXON website: [lxon.lebbex.com/doc](https://lxon.lebbex.com/doc)
